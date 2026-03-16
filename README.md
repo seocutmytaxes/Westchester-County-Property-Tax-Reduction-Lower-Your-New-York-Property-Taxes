@@ -1,0 +1,2 @@
+# Westchester-County-Property-Tax-Reduction-Lower-Your-New-York-Property-Taxes
+Westchester County | New York Property Taxes Overpaying on your property taxes? O’Connor helps homeowners inflated assessments and secure meaningful tax reductions. Don’t let overvalued assessments drive up your tax bill. Our consultants use extensive market data and local comparable sales to build strong cases for lowering your assessed value.
